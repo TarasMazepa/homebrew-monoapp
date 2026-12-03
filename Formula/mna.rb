@@ -1,17 +1,17 @@
 class Mna < Formula
   desc "Monoapp command-line application"
   homepage "https://github.com/TarasMazepa/homebrew-monoapp"
-  version '0.0.25'
+  version '0.0.26'
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/TarasMazepa/homebrew-monoapp/releases/download/cli-v#{version}/macos-arm.zip"
-    sha256 '1c7ca4cdad0f384d1b6ac3cf30d041ac015901350a6ba466ff3723bc061b14be' # macos-arm
+    sha256 'f7eedd477638d24b11dfd6ab8b435c4aee5639bb68cdc84a9f17a7cdfa7f819a' # macos-arm
   elsif OS.linux? && Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
     url "https://github.com/TarasMazepa/homebrew-monoapp/releases/download/cli-v#{version}/linux-x64.zip"
-    sha256 '0ca4aee7a51239cfc6346c0ce83013a53f31de9da4851571c8f38230b59dd96d' # linux-x64
+    sha256 'c4e70ecd6f0819ed4c29f1747ac4bf72dac3d5ae3a9031449f70133b07dd2c9e' # linux-x64
   elsif OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "https://github.com/TarasMazepa/homebrew-monoapp/releases/download/cli-v#{version}/linux-arm64.zip"
-    sha256 '0000000000000000000000000000000000000000000000000000000000000000' # linux-arm64
+    sha256 '9e8a66fbe68581d3860d1b31907d88969ed45cff73af67bb1ad4e0e6b558bfec' # linux-arm64
   end
 
   def install
