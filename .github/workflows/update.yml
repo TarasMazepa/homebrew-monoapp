@@ -33,6 +33,7 @@ jobs:
           }
           update_checksum "macos-arm"
           update_checksum "linux-x64"
+          update_checksum "linux-arm64"
           cp ./Formula/mna.rb ./Formula/mna@$VERSION.rb
           CLEAN_TAG="$(echo $VERSION | sed 's/[^a-zA-Z0-9]//g')"
           sed -i "s/class Mna < Formula/class MnaAT$CLEAN_TAG < Formula/" ./Formula/mna@$VERSION.rb
